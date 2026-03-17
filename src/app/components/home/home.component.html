@@ -1,0 +1,54 @@
+<div class="container">
+  <section class="hero">
+    <h1>Welcome to Boiler Test</h1>
+    <p class="hero-subtitle">
+      A production-ready Angular boilerplate project with modern development tools and best practices.
+    </p>
+    <div class="hero-actions">
+      <button type="button" class="btn-primary" (click)="scrollToFeatures()">
+        Get Started
+      </button>
+      <a href="https://angular.io/" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+        Learn Angular
+      </a>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <h2 class="text-center mb-3">Features</h2>
+    <div class="features-grid">
+      <div class="feature-card" *ngFor="let feature of features">
+        <div class="feature-icon">{{ feature.icon }}</div>
+        <h3>{{ feature.title }}</h3>
+        <p>{{ feature.description }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="getting-started">
+    <h2 class="text-center mb-3">Getting Started</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h3>Install Dependencies</h3>
+          <code>npm install</code>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h3>Start Development Server</h3>
+          <code>npm start</code>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h3>Build for Production</h3>
+          <code>npm run build:prod</code>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

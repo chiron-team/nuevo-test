@@ -1,0 +1,86 @@
+<div class="container">
+  <section class="about-hero">
+    <h1>About This Project</h1>
+    <p class="lead">
+      Boiler Test is a production-ready Angular boilerplate designed to kickstart your next web application
+      with modern development tools and best practices.
+    </p>
+  </section>
+
+  <section class="tech-stack">
+    <h2>Technology Stack</h2>
+    <div class="tech-grid">
+      <div class="tech-card" *ngFor="let tech of technologies">
+        <div class="tech-header">
+          <h3>{{ tech.name }}</h3>
+          <span class="version">{{ tech.version }}</span>
+        </div>
+        <p>{{ tech.description }}</p>
+        <a [href]="tech.website" target="_blank" rel="noopener noreferrer" class="tech-link">
+          Learn More →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section">
+    <h2>What's Included</h2>
+    <div class="features-list">
+      <div class="feature-item" *ngFor="let feature of features">
+        <span class="check-icon">✓</span>
+        <span>{{ feature }}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-info">
+    <h2>Project Structure</h2>
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Development</h3>
+        <ul>
+          <li>Hot module replacement</li>
+          <li>Source maps enabled</li>
+          <li>Development server with proxy support</li>
+          <li>File watching and auto-reload</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Testing</h3>
+        <ul>
+          <li>Unit tests with Jasmine</li>
+          <li>Test runner with Karma</li>
+          <li>Code coverage reports</li>
+          <li>CI/CD ready configuration</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Production</h3>
+        <ul>
+          <li>Optimized bundles</li>
+          <li>Tree shaking enabled</li>
+          <li>Minification and compression</li>
+          <li>Progressive Web App ready</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="getting-help">
+    <h2>Getting Help</h2>
+    <p>
+      If you have questions about this boilerplate or Angular development in general, here are some great resources:
+    </p>
+    <div class="help-links">
+      <a href="https://angular.io/docs" target="_blank" rel="noopener noreferrer" class="help-link">
+        Angular Documentation
+      </a>
+      <a href="https://github.com/angular/angular" target="_blank" rel="noopener noreferrer" class="help-link">
+        Angular GitHub
+      </a>
+      <a href="https://stackoverflow.com/questions/tagged/angular" target="_blank" rel="noopener noreferrer" class="help-link">
+        Stack Overflow
+      </a>
+    </div>
+  </section>
+</div>
